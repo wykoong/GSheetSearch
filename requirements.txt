@@ -1,0 +1,5 @@
+google-auth
+google-auth-oauthlib
+google-generativeai # For interacting with the Google Gemini API
+python-dotenv       # For loading environment variables from .env
+requests            # Often used for making HTTP requests, including to Apps Script Execution API
